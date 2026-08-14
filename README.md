@@ -1,6 +1,6 @@
-# Campus Exchange
+# WhaleWalk
 
-Campus Exchange is a gamified campus app that fuses **fitness tracking** with a **stock-market trading simulator**. Steps earned by walking around campus convert into in-app currency ("Campus Coins"), which can then be traded on a live simulated stock market, wagered on prediction-style bets, or spent in a cosmetics store.
+WhaleWalk is a gamified campus app that fuses **fitness tracking** with a **stock-market trading simulator**. Steps earned by walking around campus convert into in-app currency ("Campus Coins"), which can then be traded on a live simulated stock market, wagered on prediction-style bets, or spent in a cosmetics store.
 
 The app ships as two halves in one repo:
 
